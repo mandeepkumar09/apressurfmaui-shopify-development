@@ -1,88 +1,151 @@
-# 🌿 Après Surf Maui – Wellness, Treatments & Product Store
 
-**Website:** https://www.apressurfmaui.com  
-**Platform:** Shopify
+<div align="left">
 
----
+  <h1>Après Surf Maui – Wellness, Massage & Products</h1>
 
-## 📌 Project Overview
+  <p>
+    <a href="https://www.apressurfmaui.com" target="_blank">🌐 Visit Website</a>
+  </p>
 
-**Après Surf Maui** is a wellness-focused Shopify platform offering facial massage treatments, botanical skincare products, and digital gift cards.  
-The website blends **service booking** with **eCommerce**, delivering a calming, premium digital experience aligned with holistic wellness and self-care.
+  <p><strong>Platform:</strong> Shopify</p>
 
-The objective was to create a visually immersive, trust-driven website that supports both treatment discovery and product purchases while maintaining a refined brand presence.
+</div>
 
----
+<hr>
 
-## 🎯 Project Goals
+<h2>Project Summary</h2>
 
-- Present wellness treatments and products in a calm, premium manner  
-- Enable seamless product sales and gift card purchases  
-- Encourage treatment discovery and booking actions  
-- Deliver a scalable Shopify solution aligned with a luxury wellness brand  
+<p>
+  Après Surf Maui provides a Shopify site which includes wellness massage, natural products and e-gift cards.
+</p>
 
----
+<p>
+  This interactive ‘one-stop-shop’ provides users with both a beauty massage and retail experience. It incorporates a luxurious and relaxing theme and is closely related to wellness and self-care.
+</p>
 
-## 🚀 Key Features & Custom Development
+<p>
+  I aimed to produce a luxurious and relaxing website, which not only displays massage and product information, but also allows effective online retail and e-gift card functionality.
+</p>
 
-### 💆 Treatment & Service Presentation
-- Clear presentation of facial massage and wellness treatments  
-- Informational service pages focused on benefits and experience  
-- Clean content flow encouraging user exploration  
+<hr>
 
-### 🛒 Shopify eCommerce Integration
-- Shopify store setup for skincare products and gift cards  
-- Secure checkout and smooth purchasing flow  
-- Structured product pages aligned with brand aesthetics  
+<h2>Project Aims</h2>
 
-### 🎨 Brand-Focused UI & Design
-- Minimal, calming design with soft color palettes  
-- High-quality visuals supporting a luxury wellness feel  
-- Consistent typography and spacing for clarity  
+<ul>
+  <li>To showcase massage and products in a luxurious and relaxing environment.</li>
+  <li>To allow efficient and secure online retailing and e-gift card sales.</li>
+  <li>To promote massage and facilitate online bookings.</li>
+  <li>To establish an adaptable Shopify system for a luxury wellness business.</li>
+</ul>
 
-### 📱 Responsive & Performance-Optimised
-- Fully responsive across desktop, tablet, and mobile  
-- Optimised images and assets for fast load times  
-- Smooth navigation and interaction flow  
+<hr>
 
----
+<h2>Functionality & Development</h2>
 
-## 🏢 Business & Brand Context
+<h3>Massage & Beauty</h3>
 
-Après Surf Maui is rooted in **holistic wellness, connection, and self-care**, offering experiences designed to relax, restore, and rejuvenate.
+<ul>
+  <li>Easy to view massages and wellness services.</li>
+  <li>Pages containing detailed information about each service and its advantages.</li>
+  <li>Well organised and easy to navigate so as to stimulate further user interaction.</li>
+</ul>
 
-The platform supports:
-- Facial massage and wellness treatments  
-- Botanical skincare products  
-- Digital gift cards  
-- A premium, experience-led brand journey  
+<h3>🛒 e-Commerce</h3>
 
-The website was designed to reflect **tranquility, trust, and refinement**, avoiding aggressive sales tactics in favor of thoughtful engagement.
+<ul>
+  <li>Establishment of a Shopify online retail site for beauty and e-gift cards.</li>
+  <li>Efficient and secure online sales process.</li>
+  <li>Product pages which complement the brand image.</li>
+</ul>
 
----
+<h3>🎨 Design</h3>
 
-## 🧰 Technical Stack
+<ul>
+  <li>Simple, relaxed and luxuriously styled.</li>
+  <li>Professional imagery to further convey a sense of luxury and wellness.</li>
+  <li>Uniform font and inter-spacing for good readability.</li>
+</ul>
 
-- **Platform:** Shopify  
-- **Theme Customisation:** Liquid, HTML, CSS, JavaScript  
-- **Products:** Skincare items & digital gift cards  
-- **Checkout:** Shopify secure checkout  
-- **Performance:** Optimised for speed and mobile usability  
+<h3>📱 Mobile Friendly & Optimised</h3>
 
----
+<ul>
+  <li>Suitable for viewing on desktops, tablets and phones.</li>
+  <li>Images and other media have been optimised for quick loading speeds.</li>
+  <li>Easy to navigate and interact with.</li>
+</ul>
 
-## 🎯 Outcome
+<hr>
 
-The final platform delivers:
+<h2>Business & Brand Background</h2>
 
-- A refined and immersive wellness experience  
-- Clear presentation of treatments and products  
-- Smooth and secure purchasing flow  
-- Strong brand alignment and visual consistency  
-- A scalable Shopify foundation for future growth  
+<p>
+  Après Surf Maui is a wellness-centred brand, emphasising togetherness and self-care. It endeavours to provide customers with a soothing, revitalising and replenishing experience.
+</p>
 
----
+<p>The site caters for:</p>
 
-👤 **Author**  
-Developed by **Mandeep Kumar**  
-For portfolio and demonstration purposes.
+<ul>
+  <li>Wellness massage</li>
+  <li>Natural beauty products</li>
+  <li>E-gift cards</li>
+  <li>Luxury, wellness orientated brand experience.</li>
+</ul>
+
+<p>
+  As opposed to more pushy selling methods, the site was designed to exude serenity, reliability and luxury through more considered means of interaction.
+</p>
+
+<hr>
+
+<h2>Technology Used</h2>
+
+<table>
+  <tr>
+    <td><strong>Platform</strong></td>
+    <td>Shopify</td>
+  </tr>
+  <tr>
+    <td><strong>Theme</strong></td>
+    <td>Liquid, HTML, CSS and JavaScript</td>
+  </tr>
+  <tr>
+    <td><strong>Products</strong></td>
+    <td>Beauty products and e-gift cards</td>
+  </tr>
+  <tr>
+    <td><strong>Sales</strong></td>
+    <td>Shopify secure sales system</td>
+  </tr>
+  <tr>
+    <td><strong>Speed & Mobile friendliness</strong></td>
+    <td>Optimised for quick loading and mobile compatibility</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>Project Results</h2>
+
+<ul>
+  <li>Luxurious wellness experience</li>
+  <li>Good display of massage and product information.</li>
+  <li>Efficient and secure sales process.</li>
+  <li>Excellent brand representation and design uniformity.</li>
+  <li>Adaptable Shopify base for continued development.</li>
+</ul>
+
+<hr>
+
+<h2>Designer</h2>
+
+<p><strong>Mandeep Kumar</strong></p>
+
+<p>For my portfolio and as an exemplar.</p>
+
+<hr>
+
+<div align="left">
+  <a href="https://www.apressurfmaui.com" target="_blank">
+    <strong>Après Surf Maui – Visit Website ↗</strong>
+  </a>
+</div>
