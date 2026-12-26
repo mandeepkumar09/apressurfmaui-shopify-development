@@ -1,151 +1,105 @@
+# Après Surf Maui — Custom Shopify eCommerce Development
 
-<div align="left">
+![Après Surf Maui Shopify portfolio banner](apressurfmaui-shopify-development-banner.webp)
 
-  <h1>Après Surf Maui – Wellness, Massage & Products</h1>
+**Client Mockups | Theme Customization | Custom Sections | Product Customization | App & API Integration**
 
-  <p>
-    <a href="https://www.apressurfmaui.com" target="_blank">🌐 Visit Website</a>
-  </p>
+[Live Website](https://www.apressurfmaui.com/) · [Project Case Study](docs/project-case-study.md) · [Developer Portfolio](https://github.com/mandeepkumar09)
 
-  <p><strong>Platform:</strong> Shopify</p>
+---
 
-</div>
+## Project Overview
 
-<hr>
+Après Surf Maui is a wellness and skincare brand whose online presence combines a retail storefront, treatment information and treatment gift cards.
 
-<h2>Project Summary</h2>
+Mandeep Kumar developed the complete Shopify store from client-provided design mockups, including custom sections, product customization, Shopify apps and API integrations.
 
-<p>
-  Après Surf Maui provides a Shopify site which includes wellness massage, natural products and e-gift cards.
-</p>
+| Project Detail | Overview |
+| --- | --- |
+| Client | Après Surf Maui |
+| Industry | Wellness, skincare and eCommerce |
+| Project type | Live client development project |
+| Platform | Shopify |
+| Design source | Client-provided mockups |
+| Scope | Complete Shopify store, theme customization, custom sections, product customization, app and API integrations |
+| Developer | Mandeep Kumar |
+| Live website | [apressurfmaui.com](https://www.apressurfmaui.com/) |
 
-<p>
-  This interactive ‘one-stop-shop’ provides users with both a beauty massage and retail experience. It incorporates a luxurious and relaxing theme and is closely related to wellness and self-care.
-</p>
+## Business Objectives
 
-<p>
-  I aimed to produce a luxurious and relaxing website, which not only displays massage and product information, but also allows effective online retail and e-gift card functionality.
-</p>
+- Translate client-provided design mockups into a complete Shopify storefront.
+- Present skincare products, treatment information and gift cards in a consistent digital experience.
+- Support customized product presentation and flexible storefront sections.
+- Connect required Shopify apps and external APIs.
 
-<hr>
+## Development Scope
 
-<h2>Project Aims</h2>
+### Complete Shopify Store Development
 
-<ul>
-  <li>To showcase massage and products in a luxurious and relaxing environment.</li>
-  <li>To allow efficient and secure online retailing and e-gift card sales.</li>
-  <li>To promote massage and facilitate online bookings.</li>
-  <li>To establish an adaptable Shopify system for a luxury wellness business.</li>
-</ul>
+Developed the complete Shopify website using the supplied client mockups as the design reference. Palo Alto was identified in the supplied public-site technology scan.
 
-<hr>
+### Custom Sections & Product Customization
 
-<h2>Functionality & Development</h2>
+Implemented custom storefront sections and product-related functionality to meet the project's presentation and shopping requirements.
 
-<h3>Massage & Beauty</h3>
+### Shopify Apps & API Integrations
 
-<ul>
-  <li>Easy to view massages and wellness services.</li>
-  <li>Pages containing detailed information about each service and its advantages.</li>
-  <li>Well organised and easy to navigate so as to stimulate further user interaction.</li>
-</ul>
+Implemented app and API integrations as part of the confirmed scope. Specific app configurations, API endpoints, authorization and data mappings are not independently verified or published.
 
-<h3>🛒 e-Commerce</h3>
+### Public Storefront Functionality
 
-<ul>
-  <li>Establishment of a Shopify online retail site for beauty and e-gift cards.</li>
-  <li>Efficient and secure online sales process.</li>
-  <li>Product pages which complement the brand image.</li>
-</ul>
+The public website presents skincare and wellness products, treatment information, gift cards and a treatment booking entry point. The booking provider and underlying private service integration have not been independently verified.
 
-<h3>🎨 Design</h3>
+## Website Showcase
 
-<ul>
-  <li>Simple, relaxed and luxuriously styled.</li>
-  <li>Professional imagery to further convey a sense of luxury and wellness.</li>
-  <li>Uniform font and inter-spacing for good readability.</li>
-</ul>
+Explore the [live storefront](https://www.apressurfmaui.com/) and [product catalog](https://www.apressurfmaui.com/collections/all).
 
-<h3>📱 Mobile Friendly & Optimised</h3>
+The banner is an illustrative portfolio graphic using device mockups, not a verified screenshot of the current store. Actual website captures can be added to the [screenshots directory](screenshots/README.md).
 
-<ul>
-  <li>Suitable for viewing on desktops, tablets and phones.</li>
-  <li>Images and other media have been optimised for quick loading speeds.</li>
-  <li>Easy to navigate and interact with.</li>
-</ul>
+## Functional Shopify Architecture
 
-<hr>
+See the [website architecture](architecture/website-architecture.md) for a conceptual overview of the Shopify storefront, commerce platform and supporting services.
 
-<h2>Business & Brand Background</h2>
+## App & API Integration Workflow
 
-<p>
-  Après Surf Maui is a wellness-centred brand, emphasising togetherness and self-care. It endeavours to provide customers with a soothing, revitalising and replenishing experience.
-</p>
+See the [integration workflow](architecture/app-api-integration-workflow.md) for a conceptual app/API connectivity pattern. Private production architecture is not represented.
 
-<p>The site caters for:</p>
+## Technologies & Tools
 
-<ul>
-  <li>Wellness massage</li>
-  <li>Natural beauty products</li>
-  <li>E-gift cards</li>
-  <li>Luxury, wellness orientated brand experience.</li>
-</ul>
+| Technology | Role |
+| --- | --- |
+| Shopify | eCommerce platform and store administration |
+| Palo Alto | Theme identified in the supplied scan |
+| Custom theme sections | Storefront layout and product presentation |
+| Shopify apps and APIs | Confirmed integration scope |
+| Judge.me | Product review technology detected on public site |
 
-<p>
-  As opposed to more pushy selling methods, the site was designed to exude serenity, reliability and luxury through more considered means of interaction.
-</p>
+Additional publicly detected supporting tools are listed in the [technology overview](docs/technology-overview.md). Detection does not establish who configured individual tools.
 
-<hr>
+## Business Value
 
-<h2>Technology Used</h2>
+The project provides a custom Shopify storefront that brings wellness service information and online product shopping together while supporting flexible content presentation and integration requirements.
 
-<table>
-  <tr>
-    <td><strong>Platform</strong></td>
-    <td>Shopify</td>
-  </tr>
-  <tr>
-    <td><strong>Theme</strong></td>
-    <td>Liquid, HTML, CSS and JavaScript</td>
-  </tr>
-  <tr>
-    <td><strong>Products</strong></td>
-    <td>Beauty products and e-gift cards</td>
-  </tr>
-  <tr>
-    <td><strong>Sales</strong></td>
-    <td>Shopify secure sales system</td>
-  </tr>
-  <tr>
-    <td><strong>Speed & Mobile friendliness</strong></td>
-    <td>Optimised for quick loading and mobile compatibility</td>
-  </tr>
-</table>
+No unverified sales, conversion, performance, health or revenue outcomes are claimed.
 
-<hr>
+## Repository Contents
 
-<h2>Project Results</h2>
+| Resource | Description |
+| --- | --- |
+| [Project case study](docs/project-case-study.md) | Client context, objectives and developer contribution |
+| [Technology overview](docs/technology-overview.md) | Core platform and detected technologies |
+| [Quality and scope](docs/quality-and-scope.md) | Review considerations and evidence boundaries |
+| [Website architecture](architecture/website-architecture.md) | Conceptual Shopify architecture |
+| [App and API integration workflow](architecture/app-api-integration-workflow.md) | Conceptual integration pattern |
+| [Website showcase references](screenshots/README.md) | Live reference and screenshot status |
 
-<ul>
-  <li>Luxurious wellness experience</li>
-  <li>Good display of massage and product information.</li>
-  <li>Efficient and secure sales process.</li>
-  <li>Excellent brand representation and design uniformity.</li>
-  <li>Adaptable Shopify base for continued development.</li>
-</ul>
+This portfolio documents the development project. It does not distribute proprietary theme code, credentials, merchant settings, customer information or private service configuration.
 
-<hr>
+---
 
-<h2>Designer</h2>
+## About the Developer
 
-<p><strong>Mandeep Kumar</strong></p>
+**Mandeep Kumar**  
+WordPress & Shopify Developer | WooCommerce, Custom Development | API
 
-<p>For my portfolio and as an exemplar.</p>
-
-<hr>
-
-<div align="left">
-  <a href="https://www.apressurfmaui.com" target="_blank">
-    <strong>Après Surf Maui – Visit Website ↗</strong>
-  </a>
-</div>
+[Explore GitHub Portfolio](https://github.com/mandeepkumar09)
